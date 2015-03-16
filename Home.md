@@ -1,1 +1,1 @@
-MobileSolutions is a collection of code written to support a final year MEng / MSc course taught at [Computer Science Department, Aberystwyth University](http://www.aber.ac.uk/en/cs/), Wales, UK. From Academic Year 2014-2015, he course is using the Swift programming language. 
+MobileSolutions is a collection of code written to support a final year MEng / MSc course taught at [Computer Science Department, Aberystwyth University](http://www.aber.ac.uk/en/cs/), Wales, UK. From Academic Year 2014-2015, the course is using the Swift programming language. 
